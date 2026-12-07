@@ -46,26 +46,29 @@
 ![MySQL](https://img.shields.io/badge/-MySQL-085a82?style=flat-square&logo=MySQL&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=PostgreSQL&logoColor=white)
 ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=Redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/-Qdrant-DC244C?style=flat-square&logo=Qdrant&logoColor=white)
 
 ### Tools & Technologies
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=Git&logoColor=white)
 ![Github](https://img.shields.io/badge/-Github-1d1f21?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-1d1f21?style=flat-square&logo=githubactions&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=flat-square&logo=v&logoColor=white)
 ![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![Draw.io](https://img.shields.io/badge/-Draw.io-df6c0d?style=flat-square&logo=diagrams.net&logoColor=white)
 ![Excalidraw](https://img.shields.io/badge/-Excalidraw-6965DB?style=flat-square&logo=excalidraw&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=Docker&logoColor=white)
-![Cisco Packet Tracer](https://img.shields.io/badge/-Cisco_Packet_Tracer-eccd71?style=flat-square&logo=cisco&logoColor=black)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=Linux&logoColor=black)
+![Mermaid](https://img.shields.io/badge/-Mermaid-FF3670?style=flat-square&logo=Mermaid&logoColor=white)
 ![Laragon](https://img.shields.io/badge/-Laragon-0E83CD?style=flat-square&logo=laragon&logoColor=white)
 ![DBeaver](https://img.shields.io/badge/-DBeaver-F7F7F7?style=flat-square&logo=dbeaver&logoColor=brown)
 ![npm](https://img.shields.io/badge/-npm-CB3837?style=flat-square&logo=npm&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-D62B00?style=flat-square&logo=Firebase&logoColor=F7F7F7)
+![Gradle](https://img.shields.io/badge/-Gradle-02303A?style=flat-square&logo=Gradle&logoColor=white)
 ![Vite](https://img.shields.io/badge/-Vite-646CFF?style=flat-square&logo=Vite&logoColor=F6D532)
+![Firebase](https://img.shields.io/badge/-Firebase-D62B00?style=flat-square&logo=Firebase&logoColor=F7F7F7)
 ![Nginx](https://img.shields.io/badge/-Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 ![Ubuntu](https://img.shields.io/badge/-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-1d1f21?style=flat-square&logo=githubactions&logoColor=white)
+![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=Docker&logoColor=white)
+![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=Linux&logoColor=black)
 ![Winbox](https://img.shields.io/badge/-Winbox-293239?style=flat-square&logo=MikroTik&logoColor=white)
+![Cisco Packet Tracer](https://img.shields.io/badge/-Cisco_Packet_Tracer-eccd71?style=flat-square&logo=cisco&logoColor=black)
 
 ### Next to Master
 ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=Vue.js&logoColor=white)
@@ -84,7 +87,7 @@
 ![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=flat-square&logo=Jenkins&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=Kubernetes&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=TypeScript&logoColor=white)
-![Gradle](https://img.shields.io/badge/-Gradle-02303A?style=flat-square&logo=Gradle&logoColor=white)
+![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=flat-square&logo=Grafana&logoColor=white)
 
 ## Stay Connect
 
